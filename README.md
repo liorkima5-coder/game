@@ -23,6 +23,7 @@ Assets/_Project/
   Scripts/Services  (Phase 5)
   Scripts/UI        (Phase 4)
   Scripts/Dev       TargetDummy (test only)
+  Scripts/Editor    SquadRushSetup (Tools → Squad Rush → Build Test Scene)
   Prefabs/ Materials/ ScriptableObjects/ Scenes/
 ```
 
